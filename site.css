@@ -179,6 +179,9 @@ html[data-palette="sunset"] .case-prompts dt { color: var(--sun-4); }
 html[data-palette="teal"] { color-scheme: dark; --paper: #17414b; --surface: #20525c; --parchment: #2d6068; --ink: #f5f1e9; --muted: #c0d0ce; --line: #4c7479; --accent: #f5b82e; --accent-soft: #28545b; --warm: #f08a24; }
 html[data-palette="teal"] .sunset-rule { opacity: .92; }
 html[data-palette="teal"] .site-footer span:first-child { color: var(--ink); }
+/* Teal tuned to the Cathectic reverse palette */
+html[data-palette="teal"] { --sun-1: #f7c548; --sun-2: #f39a35; --sun-3: #d9372f; --sun-4: #55a7a8; --pastel-pink: #f39a35; }
+html[data-palette="teal"] .hero-btn { color: #17414b !important; }
 html[data-inverse="true"] { color-scheme: dark; --paper: #17414b; --surface: #20525c; --parchment: #2d6068; --ink: #f5f1e9; --muted: #c0d0ce; --line: #4c7479; --accent: #f5b82e; --accent-soft: #28545b; --warm: #f08a24; }
 html[data-palette="teal"][data-inverse="true"] { color-scheme: light; --paper: #f5f1e9; --surface: #fbf9f4; --parchment: #ebe4d7; --ink: #24221f; --muted: #6f6a61; --line: #d9d0c1; --accent: #17414b; --accent-soft: #e5ecea; --warm: #b64f30; }
 
